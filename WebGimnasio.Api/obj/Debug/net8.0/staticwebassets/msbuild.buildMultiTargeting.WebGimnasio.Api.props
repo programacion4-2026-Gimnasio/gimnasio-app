@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../build/WebGimnasio.Api.props" />
-</Project>

@@ -2,6 +2,14 @@ using WebGimnasio.Api.Domain.Common;
 
 namespace WebGimnasio.Api.Domain.Entities;
 
+public enum EstadoMembresia
+{
+    Inactiva = 0,
+    Activa = 1,
+    Vencida = 2,
+    Cancelada = 3
+}
+
 public class Membresia : EntityBase
 {
     public Guid ClienteId { get; set; }

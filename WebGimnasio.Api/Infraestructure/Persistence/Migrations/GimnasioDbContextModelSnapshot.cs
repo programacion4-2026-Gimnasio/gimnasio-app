@@ -29,7 +29,10 @@ namespace WebGimnasio.Api.Infraestructure.Persistence.Migrations
                     b.Property<DateTime>("CreatedAtUtc")
                         .HasColumnType("TEXT");
 
-                    b.Property<DateTime>("FechaHora")
+                    b.Property<DateTime>("FechaHoraEntrada")
+                        .HasColumnType("TEXT");
+
+                    b.Property<DateTime?>("FechaHoraSalida")
                         .HasColumnType("TEXT");
 
                     b.Property<bool>("IsDeleted")

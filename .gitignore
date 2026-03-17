@@ -1,1 +1,6 @@
-Ejemplo completo de Product v2.pdf
+bin/
+obj/
+gimnasio.db
+*.sqlite
+*.sqlite-journal
+appsettings.Development.json
