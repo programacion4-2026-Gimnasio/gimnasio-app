@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "d0ap/0MdmHVgSEU3qKxQAlNq48jDYTgVymxd7WvYxCs=",
+  "Source": "WebGimnasio.Api",
+  "BasePath": "_content/WebGimnasio.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
