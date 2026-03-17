@@ -2,6 +2,12 @@ using WebGimnasio.Api.Domain.Common;
 
 namespace WebGimnasio.Api.Domain.Entities;
 
+public enum EstadoPlan
+{
+    Inactivo = 0,
+    Activo = 1
+}
+
 public class Plan : EntityBase
 {
     public string Nombre { get; set; } = string.Empty;

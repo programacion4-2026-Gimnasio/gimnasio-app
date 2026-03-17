@@ -2,6 +2,14 @@ using WebGimnasio.Api.Domain.Common;
 
 namespace WebGimnasio.Api.Domain.Entities;
 
+public enum EstadoPago
+{
+    Pendiente = 0,
+    Completado = 1,
+    Fallido = 2,
+    Reembolsado = 3
+}
+
 public class Pago : EntityBase
 {
     public Guid ClienteId { get; set; }
